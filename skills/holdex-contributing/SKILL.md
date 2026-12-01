@@ -8,6 +8,11 @@ description: Holdex contributing rules for GitHub issues and PRs. Invoke before 
 All PRs and issues must follow the
 [Holdex Contributing Guidelines][contributing].
 
+The `DEV-` rules are edited in `holdex/wizard` under
+[`apps/webhooks/docs/rules/`][rules] and published at
+[wizard.holdex.io/docs/rules][rules-site].
+Propose a rule change there, not in this repository.
+
 ## Issues
 
 - Name: `Problem: [statement]` — must be a **job story** describing what a
@@ -49,5 +54,7 @@ All PRs and issues must follow the
   [DEV-405][dev-405]. You merge it and own the result.
 
 [contributing]: https://github.com/holdex/developers/blob/main/docs/CONTRIBUTING.md
-[dev-320]: https://github.com/holdex/developers/blob/main/docs/rules/DEV-320.md
-[dev-405]: https://github.com/holdex/developers/blob/main/docs/rules/DEV-405.md
+[dev-320]: https://wizard.holdex.io/docs/rules/DEV-320
+[dev-405]: https://wizard.holdex.io/docs/rules/DEV-405
+[rules]: https://github.com/holdex/wizard/tree/main/apps/webhooks/docs/rules
+[rules-site]: https://wizard.holdex.io/docs/rules
