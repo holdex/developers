@@ -45,6 +45,7 @@ behavior. The rules that carry these values day to day:
 - [DEV-235](./rules/DEV-235.md): aim criticism at the work, not the person
 - [DEV-240](./rules/DEV-240.md): mention someone only to ask them to act
 - [DEV-245](./rules/DEV-245.md): post a daily update on the work you own
+- [DEV-247](./rules/DEV-247.md): assign whoever blocks the work
 - [DEV-250](./rules/DEV-250.md): settle it async before calling a meeting
 
 ### Availability
